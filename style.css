@@ -1,0 +1,112 @@
+/*reset basico*/
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Linear+B&family=Oswald:wght@200..700&display=swap');
+/*reset básico */
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: "Noto Sans Linear B", sans-serif;
+}
+
+/* Fundo da página */
+body{
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/*caixa da calculadora */
+.calculadora{
+    background-color: aliceblue;
+    padding: 25px;
+    border-radius: 20px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap:20px
+}
+
+#tela{
+    width: 100%;
+    height: 60px;
+    font-size: 28px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f0f4f8;
+    color: #333;
+    text-align: right;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+/* ele vai modificar o espaçamnto entre os botoes */
+.botoes{
+    display: flex; /*ele inicia para que podemos ajustas os espaçamento dos intes */
+    flex-direction: column;
+    gap: 15px;/* ele e o espaçamento entre eles */
+    
+}
+.linha-botoes{
+    display: flex;
+    gap:15px ;
+}
+button{
+    /* ele mecheu com o espaçamento do botao e o design*/
+    padding: 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 15px;
+    background-color: palevioletred;
+    color:purple;
+    box-shadow:0 4px 8px rgb(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: all 0.2 ease;
+    flex: 1;
+
+
+
+}
+/*quando passa com o mause nele muda a cor */
+/* transform ele altera o tamanho do teclado para sobri ser elevado */
+ /* e para quando mause passa por cima*/    
+button:hover{
+    background-color: aquamarine;
+    transform: translateY(-2px); 
+}
+/* active ele vai vai fazer a mudaça quando click */
+/* quando ele estiver em active ele vai tranfomar */
+/* scale ele e a escala que ele vai*/
+button:active{
+    transform: scale(15);
+
+}
+/*aqui vamos mecher com o desgni do operador*/
+
+.operador{
+    background-color: royalblue;
+    color: palegreen;
+
+}
+.operador:hover{
+    background-color:orangered;
+}
+.botao-limpar{
+    background-color:red;
+    color: #f0f4f8;
+}
+/* ele aqui esta mudando  a cor do botao o estilo do boatao quando passa por cima*/
+.botao-limpar:hover{
+
+    background-color: #020024;
+}
+/* mudar  a cor do operador delete*/
+.delete{
+    background-color: #020024;
+    color: #f0f4f8;
+}
+.botao-zero{
+    flex: 2;
+}
