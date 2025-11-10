@@ -80,7 +80,7 @@ button:hover{
 /* quando ele estiver em active ele vai tranfomar */
 /* scale ele e a escala que ele vai*/
 button:active{
-    transform: scale(15);
+    transform: scale(1);
 
 }
 /*aqui vamos mecher com o desgni do operador*/
