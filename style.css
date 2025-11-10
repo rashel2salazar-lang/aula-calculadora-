@@ -47,7 +47,6 @@ body{
     display: flex; /*ele inicia para que podemos ajustas os espaçamento dos intes */
     flex-direction: column;
     gap: 15px;/* ele e o espaçamento entre eles */
-    
 }
 .linha-botoes{
     display: flex;
@@ -65,9 +64,6 @@ button{
     cursor: pointer;
     transition: all 0.2 ease;
     flex: 1;
-
-
-
 }
 /*quando passa com o mause nele muda a cor */
 /* transform ele altera o tamanho do teclado para sobri ser elevado */
@@ -81,14 +77,12 @@ button:hover{
 /* scale ele e a escala que ele vai*/
 button:active{
     transform: scale(1);
-
 }
 /*aqui vamos mecher com o desgni do operador*/
 
 .operador{
     background-color: royalblue;
     color: palegreen;
-
 }
 .operador:hover{
     background-color:orangered;
@@ -99,7 +93,6 @@ button:active{
 }
 /* ele aqui esta mudando  a cor do botao o estilo do boatao quando passa por cima*/
 .botao-limpar:hover{
-
     background-color: #020024;
 }
 /* mudar  a cor do operador delete*/

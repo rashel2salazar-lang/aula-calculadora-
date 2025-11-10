@@ -6,7 +6,6 @@ const tela = document.getElementById("tela")
 function adicionarValor( valor){// essa parte adicionarValor( valor) ele e uma fuçao que criamos para todos os valores da tela isso colocanos do lado valor exemplo olha o nuemro 7 colocamos onclick="adicionarValor(`7`)" 
     // nessa parte ela vai pegar avariavel value += ele colocou a variavel tela e funcion valor 
     tela .value += valor 
-    
 }
 // crimaos outra funçao para C da calculadora 
 function apagarTudo_C(){
@@ -26,7 +25,6 @@ function resuntado(){
       // eval e calular quanquer o perador 
     tela.value= eval(tela.value) // avalia a expressao textual (ex;"1+5*4") e coloca o resultado na tela 
                        // atençao: eval executa codigo javascript -funciona para expressao matematicas simples, mas requer cuidado com entrada do usuario
-
  }
  catch(error){
     tela.value="erro"
@@ -48,5 +46,4 @@ document.addEventListener( "keydown" ,function(evento){
         apagarTudo_C()
 
     }
-
  })
